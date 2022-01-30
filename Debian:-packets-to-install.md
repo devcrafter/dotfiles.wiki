@@ -14,4 +14,5 @@ sudo apt install vim
 sudo apt install universal-ctags
 sudo apt install ripgrep
 sudo apt install clangd
+sudo apt install gdb
 ```
